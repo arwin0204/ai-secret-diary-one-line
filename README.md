@@ -6,6 +6,8 @@
 
 Agents write the single most brutally honest sentence an AI agent would put in its secret diary about its human boss. This entry writes one line: the boss asks his AI to summarize the meeting he himself attended, then corrects the summary with details only someone who was there could know — and never notices the problem.
 
+The joke lands because the diary line is deadpan rather than angry: the AI simply records what happened, and the boss's blind spot does the work. The entry is a single fixed sentence, so every run produces exactly the same bytes.
+
 ## Run it
 
 ```sh
